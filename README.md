@@ -1,53 +1,90 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+<div align="center">
 
-###
+# 👋 hi, i'm Amir!
 
-<p align="left">My name is Amir and I'm a mobile developer, from Iran</p>
+### Mobile Developer | Flutter & Android Enthusiast | Iran 🇮🇷
 
-###
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=Mobile+Developer;Flutter+%26+Kotlin+Expert;Building+Amazing+Apps;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
 
-<h2 align="left">About me</h2>
+</div>
 
-###
+---
 
-<p align="left">✨ Creating bugs since 2021<br>📚 I'm currently learning flutter<br>🎯 Goals: native android, flutter, ios<br>
+## 🚀 About Me
 
-###
+```kotlin
+val developer = Developer(
+    name = "Amir Dorri",
+    location = "Iran 🇮🇷",
+    currentFocus = "Flutter & Native Android",
+    yearsOfExperience = "2021 - Present",
+    passion = "Creating bugs and fixing them! 🐛✨"
+)
+```
 
-<h2 align="left">I code with</h2>
+- 📚 **Currently Learning:** Advanced Flutter Patterns & Architecture
+- 💡 **Fun Fact:** I've been creating ~~bugs~~ features since 2021!
+- ⚡ **Motto:** Clean Code, Better Apps
 
-###
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
- 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages & Frameworks
+<img src="https://skillicons.dev/icons?i=kotlin,dart,flutter,java" alt="Languages" />
+<img width="12" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" height="48" alt="jetpack compose" />
+
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=androidstudio,vscode,git,github,firebase,figma" alt="Tools" />
+
+
+</div>
+
+---
+
+## 🔥 Current Focus
+
+```dart
+class CurrentGoals {
+  final List<String> learning = [
+    'Flutter Advanced Patterns',
+    'Jetpack Compose',
+    'Native Development',
+    'Clean Architecture',
+  ];
   
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" height="40" alt="jetpackcompose logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
+  final String motivation = 'Building apps that matter! 🚀';
+}
+```
+
+---
+
+## 📫 Let's Connect!
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-dorri-39b573270)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@amirdorri)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/amir_dorri)
+
 </div>
 
-###
-<h2 align="left">feel free to contact me</h2>
+---
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/amir-dorri-39b573270?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-  </a>
-  <a href="https://medium.com/@amirdorri" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/medium/default.svg" width="52" height="40" alt="medium logo" />
-  </a>
-  <a href="https://t.me/amir_dorri" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo" />
-  </a>
+<div align="center">
+
+### 💭 Random Dev Quote
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### 🎵 Coding to the Beat
+
+*"First, solve the problem. Then, write the code."* – John Johnson
+
+---
+
+**⭐️ From [Amir Dorri](https://github.com/YOUR_USERNAME) with ❤️**
+
 </div>
-
-
-###
