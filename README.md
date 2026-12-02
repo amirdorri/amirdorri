@@ -85,6 +85,6 @@ class CurrentGoals {
 
 ---
 
-**⭐️ From [Amir Dorri](https://github.com/YOUR_USERNAME) with ❤️**
+**⭐️ From [Amir Dorri](https://github.com/amirdorri) with ❤️**
 
 </div>
