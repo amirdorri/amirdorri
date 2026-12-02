@@ -2,7 +2,7 @@
 
 # 👋 hi, i'm Amir!
 
-### Mobile Developer | Kotlin & Flutter Enthusiast | Iran 🇮🇷
+### Mobile Developer | Kotlin & Flutter Enthusiast | Iran
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=Mobile+Developer;Flutter+%26+Kotlin+Expert;Building+Amazing+Apps;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
 
